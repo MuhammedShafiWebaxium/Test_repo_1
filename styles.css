@@ -43,13 +43,16 @@ nav a:hover { text-decoration: underline; }
 .hero { display: grid; gap: 2.5rem; align-items: center; padding-block: 3.3rem 3.9rem; }
 .hero h1 { margin-block: 1.15rem; font-size: clamp(2.8rem, 8.8vw, 6.3rem); }
 .hero h1 em { color: #40604b; font-weight: inherit; }
+.hero-line { display: block; clip-path: inset(0 -.15em -.15em -.15em); }
+.hero-line > * { display: block; }
 .eyebrow { display: flex; align-items: center; gap: .55rem; font-size: .8rem; font-weight: 750; letter-spacing: .13em; text-transform: uppercase; }
 .eyebrow > span { width: .55rem; height: .55rem; flex: none; border-radius: 50%; background: #bc6448; }
 .lede { max-width: 28rem; margin-bottom: 1.5rem; color: var(--muted); font-size: clamp(1.06rem, 2vw, 1.24rem); }
 .hero-media { position: relative; isolation: isolate; margin-inline: .45rem; }
 .hero-media::before { content: ""; position: absolute; z-index: -1; inset: .7rem -.55rem -.65rem .65rem; border: 1px solid #81917c; border-radius: 44% 44% 1.25rem 1.25rem / 34% 34% 1.25rem 1.25rem; }
-.hero-photo { overflow: hidden; aspect-ratio: 1.13; border-radius: 44% 44% 1.25rem 1.25rem / 34% 34% 1.25rem 1.25rem; background: #c6b49b; }
+.hero-photo { position: relative; overflow: hidden; aspect-ratio: 1.13; border-radius: 44% 44% 1.25rem 1.25rem / 34% 34% 1.25rem 1.25rem; background: #c6b49b; }
 .hero-photo img { height: 100%; object-fit: cover; object-position: center 41%; }
+.hero-curtain { position: absolute; inset: 0; visibility: hidden; pointer-events: none; background: var(--coral); transform-origin: right center; }
 .hero-stamp { position: absolute; right: -.7rem; bottom: 1.25rem; display: grid; place-items: center; width: clamp(3.7rem, 8vw, 6.3rem); aspect-ratio: 1; border-radius: 50%; color: var(--ink); background: var(--coral); }
 .hero-stamp span { font: clamp(2rem, 5vw, 3.75rem)/1 var(--sans); }
 

@@ -7,6 +7,7 @@
   <title>Stedinow | Study abroad with a plan</title>
   <link rel="stylesheet" href="./styles.css">
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
   <script src="./script.js" defer></script>
 </head>
 <body>
@@ -26,13 +27,17 @@
     <section class="hero wrap" aria-labelledby="hero-title">
       <div class="hero-copy">
         <p class="eyebrow"><span></span> Study abroad guidance</p>
-        <h1 id="hero-title">Study abroad.<br><em>Start with a plan.</em></h1>
+        <h1 id="hero-title">
+          <span class="hero-line"><span>Study abroad.</span></span>
+          <span class="hero-line"><em>Start with a plan.</em></span>
+        </h1>
         <p class="lede">Find a course that fits your goals, build an application checklist, and prepare for your first weeks abroad.</p>
         <a class="button button-primary" href="#services">Explore services</a>
       </div>
       <figure class="hero-media">
         <div class="hero-photo">
           <img src="./assets/campus.webp" alt="Student with a backpack and notebook on a university campus" fetchpriority="high">
+          <span class="hero-curtain" aria-hidden="true"></span>
         </div>
         <span class="hero-stamp" aria-hidden="true"><span>✳</span></span>
       </figure>
